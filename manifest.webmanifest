@@ -1,0 +1,19 @@
+{
+  "name": "RAGHAD · My Little English Adventure",
+  "short_name": "RAGHAD",
+  "description": "A playful English learning adventure for kindergarten: letters, words, numbers and listening games.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#cfeeff",
+  "theme_color": "#7C3AED",
+  "categories": ["education", "kids", "games"],
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

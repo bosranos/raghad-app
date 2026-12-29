@@ -1,5 +1,5 @@
 /* RAGHAD offline shell. Bump CACHE when the app is redeployed. */
-const CACHE = 'raghad-202612300109'
+const CACHE = 'raghad-202612300130'
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-180.png']
 
 self.addEventListener('install', (event) => {
